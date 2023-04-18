@@ -197,6 +197,7 @@ target_link_libraries(qbt_base
         OpenSSL::Crypto
         OpenSSL::SSL
         ZLIB::ZLIB
+        stdc++fs
     PUBLIC
         LibtorrentRasterbar::torrent-rasterbar
         Qt::Core
