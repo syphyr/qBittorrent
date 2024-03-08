@@ -201,7 +201,6 @@ target_link_libraries(qbt_base
     PUBLIC
         LibtorrentRasterbar::torrent-rasterbar
         Qt::Core
-        Qt::CorePrivate
         Qt::Network
         Qt::Sql
         Qt::Xml
